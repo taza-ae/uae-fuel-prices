@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t d">
+<title id="t">UAE Super 98 petrol price, AED per litre, by month since August 2015</title>
+<desc id="d">Step chart. Peak 4.63 AED in July 2022. Latest 3.28 AED in December 2026. Data: data/prices.csv. Source: Taza (https://taza.ae).</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#102a52"/><stop offset="1" stop-color="#094a68"/></linearGradient><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd6c2" stop-opacity=".30"/><stop offset="1" stop-color="#7fd6c2" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="560" rx="18" fill="url(#bg)"/>
+<g font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+<text x="86" y="44" font-size="15" font-weight="700" fill="#7fd6c2" letter-spacing="1.5">TAZA  ·  UAE FUEL PRICES</text>
+<text x="86" y="72" font-size="24" font-weight="700" fill="#ffffff">Super 98 petrol, AED per litre, every month since deregulation</text>
+<line x1="86" y1="490.0" x2="1050" y2="490.0" stroke="#2a5a7a" stroke-width="1"/>
+<text x="74" y="495.0" font-size="14" fill="#8fb3c4" text-anchor="end">1.00</text>
+<line x1="86" y1="440.2" x2="1050" y2="440.2" stroke="#2a5a7a" stroke-width="1"/>
+<text x="74" y="445.2" font-size="14" fill="#8fb3c4" text-anchor="end">1.50</text>
+<line x1="86" y1="390.5" x2="1050" y2="390.5" stroke="#2a5a7a" stroke-width="1"/>
+<text x="74" y="395.5" font-size="14" fill="#8fb3c4" text-anchor="end">2.00</text>
+<line x1="86" y1="340.8" x2="1050" y2="340.8" stroke="#2a5a7a" stroke-width="1"/>
+<text x="74" y="345.8" font-size="14" fill="#8fb3c4" text-anchor="end">2.50</text>
+<line x1="86" y1="291.0" x2="1050" y2="291.0" stroke="#2a5a7a" stroke-width="1"/>
+<text x="74" y="296.0" font-size="14" fill="#8fb3c4" text-anchor="end">3.00</text>
+<line x1="86" y1="241.2" x2="1050" y2="241.2" stroke="#2a5a7a" stroke-width="1"/>
+<text x="74" y="246.2" font-size="14" fill="#8fb3c4" text-anchor="end">3.50</text>
+<line x1="86" y1="191.5" x2="1050" y2="191.5" stroke="#2a5a7a" stroke-width="1"/>
+<text x="74" y="196.5" font-size="14" fill="#8fb3c4" text-anchor="end">4.00</text>
+<line x1="86" y1="141.8" x2="1050" y2="141.8" stroke="#2a5a7a" stroke-width="1"/>
+<text x="74" y="146.8" font-size="14" fill="#8fb3c4" text-anchor="end">4.50</text>
+<line x1="86" y1="92.0" x2="1050" y2="92.0" stroke="#2a5a7a" stroke-width="1"/>
+<text x="74" y="97.0" font-size="14" fill="#8fb3c4" text-anchor="end">5.00</text>
+<line x1="121.2" y1="490" x2="121.2" y2="496" stroke="#8fb3c4" stroke-width="1"/>
+<text x="121.2" y="516" font-size="14" fill="#8fb3c4" text-anchor="middle">2016</text>
+<line x1="205.6" y1="490" x2="205.6" y2="496" stroke="#8fb3c4" stroke-width="1"/>
+<text x="205.6" y="516" font-size="14" fill="#8fb3c4" text-anchor="middle">2017</text>
+<line x1="290.1" y1="490" x2="290.1" y2="496" stroke="#8fb3c4" stroke-width="1"/>
+<text x="290.1" y="516" font-size="14" fill="#8fb3c4" text-anchor="middle">2018</text>
+<line x1="374.5" y1="490" x2="374.5" y2="496" stroke="#8fb3c4" stroke-width="1"/>
+<text x="374.5" y="516" font-size="14" fill="#8fb3c4" text-anchor="middle">2019</text>
+<line x1="458.9" y1="490" x2="458.9" y2="496" stroke="#8fb3c4" stroke-width="1"/>
+<text x="458.9" y="516" font-size="14" fill="#8fb3c4" text-anchor="middle">2020</text>
+<line x1="543.4" y1="490" x2="543.4" y2="496" stroke="#8fb3c4" stroke-width="1"/>
+<text x="543.4" y="516" font-size="14" fill="#8fb3c4" text-anchor="middle">2021</text>
+<line x1="627.8" y1="490" x2="627.8" y2="496" stroke="#8fb3c4" stroke-width="1"/>
+<text x="627.8" y="516" font-size="14" fill="#8fb3c4" text-anchor="middle">2022</text>
+<line x1="712.2" y1="490" x2="712.2" y2="496" stroke="#8fb3c4" stroke-width="1"/>
+<text x="712.2" y="516" font-size="14" fill="#8fb3c4" text-anchor="middle">2023</text>
+<line x1="796.7" y1="490" x2="796.7" y2="496" stroke="#8fb3c4" stroke-width="1"/>
+<text x="796.7" y="516" font-size="14" fill="#8fb3c4" text-anchor="middle">2024</text>
+<line x1="881.1" y1="490" x2="881.1" y2="496" stroke="#8fb3c4" stroke-width="1"/>
+<text x="881.1" y="516" font-size="14" fill="#8fb3c4" text-anchor="middle">2025</text>
+<line x1="965.6" y1="490" x2="965.6" y2="496" stroke="#8fb3c4" stroke-width="1"/>
+<text x="965.6" y="516" font-size="14" fill="#8fb3c4" text-anchor="middle">2026</text>
+<path d="M86.0,365.6H93.0V383.5H100.1V400.4H107.1V409.4H114.1V411.4H121.2V421.3H128.2V432.3H135.3V443.2H142.3V428.3H149.3V412.4H156.4V404.4H163.4V402.4H170.4V417.4H177.5V415.4H184.5V409.4H191.5V400.4H198.6V410.4H205.6V399.5H212.7V390.5H219.7V387.5H226.7V395.5H233.8V389.5H240.8V394.5H247.8V404.4H254.9V401.4H261.9V389.5H268.9V378.6H276.0V387.5H283.0V375.6H290.1V366.6H297.1V354.7H304.1V357.7H311.2V357.7H318.2V341.7H325.2V327.8H332.3V334.8H339.3V333.8H346.4V331.8H353.4V329.8H360.4V333.8H367.5V365.6H374.5V390.5H381.5V395.5H388.6V386.5H395.6V367.6H402.6V342.7H409.7V337.8H416.7V360.7H423.8V353.7H430.8V362.6H437.8V366.6H444.9V370.6H451.9V366.6H458.9V366.6H466.0V366.6H473.0V374.6H480.0V399.5H487.1V399.5H494.1V399.5H501.2V399.5H508.2V399.5H515.2V399.5H522.3V399.5H529.3V399.5H536.3V399.5H543.4V399.5H550.4V399.5H557.4V378.6H564.5V361.6H571.5V360.7H578.6V352.7H585.6V343.7H592.6V332.8H599.7V335.8H606.7V330.8H613.7V310.9H620.8V313.9H627.8V325.8H634.8V297.0H641.9V268.1H648.9V217.4H656.0V225.3H663.0V176.6H670.0V128.8H677.1V188.5H684.1V250.2H691.1V288.0H698.2V259.2H705.2V261.1H712.2V312.9H719.3V286.0H726.3V282.0H733.4V290.0H740.4V275.1H747.4V296.0H754.5V291.0H761.5V277.1H768.5V249.2H775.6V247.2H782.6V288.0H789.6V295.0H796.7V308.9H803.7V302.9H810.8V288.0H817.8V276.1H824.8V257.2H831.9V277.1H838.9V292.0H845.9V286.0H853.0V301.0H860.0V324.8H867.1V316.9H874.1V329.8H881.1V329.8H888.2V316.9H895.2V317.9H902.2V333.8H909.3V332.8H916.3V332.8H923.3V320.9H930.4V321.8H937.4V320.9H944.5V313.9H951.5V327.8H958.5V320.9H965.6V337.8H972.6V345.7H979.6V331.8H986.7V252.2H993.7V225.3H1000.7V196.5H1007.8V251.2H1014.8V231.3H1021.9V211.4H1028.9V151.7H1035.9V175.6H1043.0V263.1H1050.0V490.0H86.0Z" fill="url(#fill)"/>
+<path d="M86.0,365.6H93.0V383.5H100.1V400.4H107.1V409.4H114.1V411.4H121.2V421.3H128.2V432.3H135.3V443.2H142.3V428.3H149.3V412.4H156.4V404.4H163.4V402.4H170.4V417.4H177.5V415.4H184.5V409.4H191.5V400.4H198.6V410.4H205.6V399.5H212.7V390.5H219.7V387.5H226.7V395.5H233.8V389.5H240.8V394.5H247.8V404.4H254.9V401.4H261.9V389.5H268.9V378.6H276.0V387.5H283.0V375.6H290.1V366.6H297.1V354.7H304.1V357.7H311.2V357.7H318.2V341.7H325.2V327.8H332.3V334.8H339.3V333.8H346.4V331.8H353.4V329.8H360.4V333.8H367.5V365.6H374.5V390.5H381.5V395.5H388.6V386.5H395.6V367.6H402.6V342.7H409.7V337.8H416.7V360.7H423.8V353.7H430.8V362.6H437.8V366.6H444.9V370.6H451.9V366.6H458.9V366.6H466.0V366.6H473.0V374.6H480.0V399.5H487.1V399.5H494.1V399.5H501.2V399.5H508.2V399.5H515.2V399.5H522.3V399.5H529.3V399.5H536.3V399.5H543.4V399.5H550.4V399.5H557.4V378.6H564.5V361.6H571.5V360.7H578.6V352.7H585.6V343.7H592.6V332.8H599.7V335.8H606.7V330.8H613.7V310.9H620.8V313.9H627.8V325.8H634.8V297.0H641.9V268.1H648.9V217.4H656.0V225.3H663.0V176.6H670.0V128.8H677.1V188.5H684.1V250.2H691.1V288.0H698.2V259.2H705.2V261.1H712.2V312.9H719.3V286.0H726.3V282.0H733.4V290.0H740.4V275.1H747.4V296.0H754.5V291.0H761.5V277.1H768.5V249.2H775.6V247.2H782.6V288.0H789.6V295.0H796.7V308.9H803.7V302.9H810.8V288.0H817.8V276.1H824.8V257.2H831.9V277.1H838.9V292.0H845.9V286.0H853.0V301.0H860.0V324.8H867.1V316.9H874.1V329.8H881.1V329.8H888.2V316.9H895.2V317.9H902.2V333.8H909.3V332.8H916.3V332.8H923.3V320.9H930.4V321.8H937.4V320.9H944.5V313.9H951.5V327.8H958.5V320.9H965.6V337.8H972.6V345.7H979.6V331.8H986.7V252.2H993.7V225.3H1000.7V196.5H1007.8V251.2H1014.8V231.3H1021.9V211.4H1028.9V151.7H1035.9V175.6H1043.0V263.1H1050.0" fill="none" stroke="#7fd6c2" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="673.5" cy="128.8" r="7" fill="#ff7a45" stroke="#ffffff" stroke-width="2"/>
+<text x="659.5" y="120.8" font-size="15" font-weight="700" fill="#ffffff" text-anchor="end">Peak 4.63</text>
+<text x="659.5" y="140.8" font-size="13" fill="#cfe8ee" text-anchor="end">Jul 2022</text>
+<circle cx="1050.0" cy="263.1" r="5" fill="#ffffff"/>
+<text x="1062.0" y="261.1" font-size="20" font-weight="700" fill="#ffffff">3.28</text>
+<text x="1062.0" y="280.1" font-size="13" fill="#cfe8ee">Dec 2026</text>
+<circle cx="138.8" cy="443.2" r="4" fill="#cfe8ee"/>
+<text x="148.8" y="469.2" font-size="13" fill="#cfe8ee">Low 1.47 · Mar 2016</text>
+<text x="86" y="542" font-size="13" fill="#8fb3c4">Pump prices set by the UAE Fuel Price Committee; VAT 5% included from January 2018.</text>
+<text x="1176" y="542" font-size="13" font-weight="700" fill="#7fd6c2" text-anchor="end">Source: Taza · taza.ae</text>
+</g></svg>
