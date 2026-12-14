@@ -1,0 +1,24 @@
+{
+  "name": "uae-fuel-prices",
+  "github": "taza-ae/uae-fuel-prices",
+  "doi": "",
+  "title": "UAE Fuel Prices: Monthly Petrol and Diesel",
+  "subtitle": "Super 98, Special 95, E-Plus 91 and diesel in the UAE, with sources",
+  "pretty_name": "UAE fuel prices",
+  "licence": {
+    "hf": {"license": "cc-by-4.0"},
+    "kaggle": "CC-BY-4.0",
+    "kaggle_fallback": "other"
+  },
+  "files": ["data/prices.csv", "data/prices.json", "SOURCES.md", "LICENSE.md", "NOTICE", "CHANGELOG.md", "CITATION.cff", "llms.txt"],
+  "hf_images": ["img/super98.svg"],
+  "cover": ".github/social-preview.png",
+  "hf_tags": ["uae", "dubai", "fuel-prices", "petrol", "gasoline", "diesel", "energy", "time-series", "open-data", "tabular"],
+  "hf_size": "n<1K",
+  "hf_configs": [
+    {"config_name": "prices", "data_files": "data/prices.csv", "default": true}
+  ],
+  "kaggle_keywords": ["economics", "time series analysis", "finance", "tabular", "asia"],
+  "notebook_title": "UAE fuel prices: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), uae-fuel-prices"
+}
