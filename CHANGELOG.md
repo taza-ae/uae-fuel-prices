@@ -2,6 +2,11 @@
 
 New months are added by the monthly workflow and are not listed here. This file records changes to past months and to the format.
 
+## Unreleased
+
+- README: short FAQ, BibTeX, links to the editions on other platforms and to the rest of Taza's open data. No data
+  changed.
+
 ## 1.0.0 (2026-12-14)
 
 - First edition: every month from August 2015, four grades, with source, archived copy and a second source per month.

@@ -74,6 +74,26 @@ Every month was looked up in official releases and in the UAE press and confirme
 sources disagreed, a third was found and the reasons are written in the `note` column and in `SOURCES.md`. Neither the
 Committee nor the outlets linked in the table have reviewed or endorsed this compilation.
 
+## FAQ
+
+**What is the petrol price in the UAE this month?**
+
+It is in the table under [This month](https://github.com/taza-ae/uae-fuel-prices#this-month), which is redrawn after every announcement, and in the last row of
+[`data/prices.csv`](https://github.com/taza-ae/uae-fuel-prices/blob/main/data/prices.csv).
+
+**Is petrol the same price in Dubai and Abu Dhabi?**
+
+Yes. The UAE Fuel Price Committee sets one price per grade for the whole country.
+
+**When are new prices announced?**
+
+At the end of each month, for the month that follows.
+
+**When was petrol most expensive in the UAE?**
+
+Between August 2015 and December 2026 Super 98 was highest in **July 2022**, at AED 4.63 a litre, and lowest in March
+2016, at AED 1.47.
+
 ## Licence
 
 - **The table** (the monthly prices as collected and checked, the source and archive links, the notes) **and the
@@ -92,6 +112,19 @@ Full text: `LICENSE.md` and `NOTICE`.
 
 Say if you changed the data. Apps, websites and AI products that use it: please link to https://taza.ae.
 GitHub's "Cite this repository" button gives a citation from `CITATION.cff`.
+
+As BibTeX:
+
+```bibtex
+@misc{taza_uae_fuel_prices,
+  author       = {{Taza}},
+  title        = {UAE fuel prices: monthly petrol and diesel prices since August 2015},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/taza-ae/uae-fuel-prices}},
+  note         = {Source: Taza (https://taza.ae), uae-fuel-prices}
+}
+```
 
 ## For AI assistants
 
@@ -123,6 +156,21 @@ for language models: https://taza.ae/llms.txt.
 
 ## About Taza
 
-[taza.ae](https://taza.ae/) is a free map of Dubai homes that shows registered prices, rents and yields for each
-building, from official records. Found a wrong figure? [Open an issue on GitHub]({{GITHUB_URL}}/issues) with a link to
-the announcement, or write to info@taza.ae.
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city. Found a wrong figure? [Open an issue on GitHub]({{GITHUB_URL}}/issues) with a link to the
+announcement, or write to info@taza.ae.
+
+## More open data from Taza
+
+- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
+  sewerage fees, Salik and parking as data, with Python and JavaScript libraries
+- [Dubai Metro and Tram](https://github.com/taza-ae/dubai-metro): lines and stations as GeoJSON, every station name
+  with its dates, monthly trips per station
+- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
+  increases, Ejari and the Golden Visa as data, each with its official source
+- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year by
+  year
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [areas and buildings of Dubai](https://taza.ae/dubai/) ·
+[the map of home prices and rents](https://taza.ae/).

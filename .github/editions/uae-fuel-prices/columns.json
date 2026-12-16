@@ -1,0 +1,40 @@
+{
+ "prices.csv": {
+  "description": "One row per month: four pump prices with their sources",
+  "columns": {
+   "month": "Month the prices apply to, YYYY-MM",
+   "super98": "Super 98 petrol, AED per litre",
+   "special95": "Special 95 petrol, AED per litre",
+   "eplus91": "E-Plus 91 petrol, AED per litre",
+   "diesel": "Diesel, AED per litre",
+   "vat_included": "yes from January 2018, when 5% VAT began; the pump price includes it",
+   "source_name": "Outlet the prices were read from",
+   "source_url": "Link to that announcement or report",
+   "archive_url": "Archived copy of the page",
+   "check_name": "Second outlet with the same prices",
+   "check_url": "Link to the second outlet",
+   "note": "Conflicts between sources and weaker checks"
+  }
+ },
+ "prices.json": {
+  "description": "The same rows as JSON"
+ },
+ "SOURCES.md": {
+  "description": "Sources with links and archived copies"
+ },
+ "LICENSE.md": {
+  "description": "Licence of the tables and of the source records"
+ },
+ "NOTICE": {
+  "description": "Credit line"
+ },
+ "CHANGELOG.md": {
+  "description": "What changed in each edition"
+ },
+ "CITATION.cff": {
+  "description": "Citation for papers"
+ },
+ "llms.txt": {
+  "description": "Short summary for language models"
+ }
+}

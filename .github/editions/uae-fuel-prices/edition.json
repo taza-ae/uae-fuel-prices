@@ -20,5 +20,9 @@
   ],
   "kaggle_keywords": ["economics", "time series analysis", "finance", "tabular", "asia"],
   "notebook_title": "UAE fuel prices: starter notebook",
-  "credit_line": "Source: Taza (https://taza.ae), uae-fuel-prices"
+  "credit_line": "Source: Taza (https://taza.ae), uae-fuel-prices",
+  "update_frequency": "monthly",
+  "sources": "Monthly announcements of the UAE Fuel Price Committee, read from official releases and UAE press. Every row links its source, an archived copy and a second outlet.",
+  "notebook_tags": ["economics", "finance", "asia", "data visualization", "pandas"],
+  "hf_task_categories": ["time-series-forecasting"]
 }

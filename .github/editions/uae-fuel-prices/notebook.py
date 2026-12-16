@@ -5,6 +5,8 @@
 # Special 95, E-Plus 91 and diesel, AED per litre, as set by the UAE Fuel Price Committee. Every month has a source
 # link, an archived copy and a second source. Compiled by [Taza](https://taza.ae/).
 #
+# [Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+#
 # GitHub: [taza-ae/uae-fuel-prices](https://github.com/taza-ae/uae-fuel-prices) ·
 # Map of Dubai home prices and rents: [taza.ae](https://taza.ae/)
 
