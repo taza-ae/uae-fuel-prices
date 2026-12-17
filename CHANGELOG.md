@@ -2,8 +2,9 @@
 
 New months are added by the monthly workflow and are not listed here. This file records changes to past months and to the format.
 
-## Unreleased
+## 1.0.1 (2026-12-17)
 
+- First release archived on Zenodo, with a DOI. No change in the data.
 - README: short FAQ, BibTeX, links to the editions on other platforms and to the rest of Taza's open data. No data
   changed.
 
