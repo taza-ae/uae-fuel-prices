@@ -4,6 +4,8 @@
 
 # UAE fuel prices
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319456.svg)](https://doi.org/10.5281/zenodo.25319456)
+
 Petrol and diesel prices in the United Arab Emirates for **every month since fuel prices were deregulated in August 2015**:
 Super 98, Special 95, E-Plus 91 and diesel, in dirhams per litre, as set by the UAE Fuel Price Committee. Every month
 carries a link to the announcement it was taken from, an archived copy of that page and a second source it was checked
@@ -14,7 +16,7 @@ about the city.
 
 **[prices.csv](data/prices.csv)** · [prices.json](data/prices.json) · [Sources and conflicts](SOURCES.md) · [How to credit](#how-to-credit) · **[Open the map of Dubai home prices](https://taza.ae/)**
 
-**Also on:** [Hugging Face](https://huggingface.co/datasets/taza-ae/uae-fuel-prices) · [Kaggle](https://www.kaggle.com/datasets/tazaae/uae-fuel-prices) · [starter notebook](https://www.kaggle.com/code/tazaae/uae-fuel-prices-starter-notebook)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319456) · [Hugging Face](https://huggingface.co/datasets/taza-ae/uae-fuel-prices) · [Kaggle](https://www.kaggle.com/datasets/tazaae/uae-fuel-prices) · [starter notebook](https://www.kaggle.com/code/tazaae/uae-fuel-prices-starter-notebook)
 
 ## This month
 
@@ -151,6 +153,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/uae-fuel-prices}},
+  doi          = {10.5281/zenodo.25319456},
   note         = {Source: Taza (https://taza.ae), uae-fuel-prices}
 }
 ```
