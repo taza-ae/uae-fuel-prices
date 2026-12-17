@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/uae-fuel-prices"><img src="img/cover.png" alt="UAE fuel prices: petrol and diesel at the pump, every month since deregulation, with a source for every month. An open dataset by Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # UAE fuel prices
@@ -10,6 +12,7 @@ month carries a link to the announcement it was taken from, an archived copy of 
 checked against.
 
 [GitHub]({{GITHUB_URL}}) (monthly update scripts, sources and conflicts) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/uae-fuel-prices)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/uae-fuel-prices)<!--/kaggle--> ·
 **[Map of Dubai home prices and rents](https://taza.ae/)**
 
@@ -122,6 +125,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/uae-fuel-prices}},
+  doi          = {{{DOI}}},
   note         = {Source: Taza (https://taza.ae), uae-fuel-prices}
 }
 ```
