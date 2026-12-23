@@ -125,8 +125,8 @@ At the end of each month, for the month that follows.
 
 **When was petrol most expensive in the UAE?**
 
-Between August 2015 and December 2026 Super 98 was highest in **July 2022**, at AED 4.63 a litre, and lowest in March
-2016, at AED 1.47.
+Since deregulation in August 2015 Super 98 was highest in **July 2022**, at AED 4.63 a litre, and lowest in March 2016,
+at AED 1.47.
 
 ## Fuel and where you live
 
