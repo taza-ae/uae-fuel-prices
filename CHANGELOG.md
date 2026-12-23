@@ -10,6 +10,7 @@ New months are added by the monthly workflow and are not listed here. This file 
 
 ## 1.0.0 (2026-12-14)
 
-- First edition: every month from August 2015, four grades, with source, archived copy and a second source per month.
+- First edition: every month from August 2015, four grades, with a source for every month and an archived copy and a
+  second source for nearly all.
 - Notes on every month where sources disagree or a grade rests on one outlet; summary in SOURCES.md.
 - Monthly GitHub Action (Gulf News historical fuel rates + ADNOC Distribution pump prices).

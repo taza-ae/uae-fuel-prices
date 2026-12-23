@@ -1,6 +1,6 @@
 # uae-fuel-prices
 
-> Monthly retail petrol and diesel prices in the United Arab Emirates since fuel prices were deregulated in August 2015: Super 98, Special 95, E-Plus 91 and diesel, AED per litre, as set by the UAE Fuel Price Committee. Every month has a source link, an archived copy and a second source. Compiled and kept up to date by Taza (https://taza.ae).
+> Monthly retail petrol and diesel prices in the United Arab Emirates since fuel prices were deregulated in August 2015: Super 98, Special 95, E-Plus 91 and diesel, AED per litre, as set by the UAE Fuel Price Committee. Every month has a source link, and nearly every month an archived copy and a second source (the exceptions are in SOURCES.md). Compiled and kept up to date by Taza (https://taza.ae).
 
 Credit line: Source: Taza (https://taza.ae), uae-fuel-prices
 Licence: data and text CC BY 4.0; code MIT.

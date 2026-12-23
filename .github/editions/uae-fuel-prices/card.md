@@ -8,8 +8,8 @@
 
 Petrol and diesel prices in the United Arab Emirates for **every month since fuel prices were deregulated in August
 2015**: Super 98, Special 95, E-Plus 91 and diesel, in dirhams per litre, as set by the UAE Fuel Price Committee. Every
-month carries a link to the announcement it was taken from, an archived copy of that page and a second source it was
-checked against.
+month carries a link to the announcement or report it was taken from, and nearly every month an archived copy of that
+page and a second source it was checked against; the few exceptions are listed in `SOURCES.md`.
 
 [GitHub]({{GITHUB_URL}}) (monthly update scripts, sources and conflicts) ·
 [DOI {{DOI}}](https://doi.org/{{DOI}}) ·
@@ -73,8 +73,9 @@ The UAE Fuel Price Committee, chaired by the Ministry of Energy and Infrastructu
 since 1 August 2015, following global prices. Its announcements are carried by WAM, the fuel retailers (ADNOC
 Distribution, ENOC, Emarat) and the UAE press, but there is no official archive of past months.
 
-Every month was looked up in official releases and in the UAE press and confirmed by **two different outlets**. Where
-sources disagreed, a third was found and the reasons are written in the `note` column and in `SOURCES.md`. Neither the
+Every month was looked up in official releases and in the UAE press and confirmed by **two different outlets**, except
+three months of 2017 and 2018 for which only one was found. Where sources disagreed, a third was found and the reasons
+are written in the `note` column and in `SOURCES.md`. Neither the
 Committee nor the outlets linked in the table have reviewed or endorsed this compilation.
 
 ## FAQ

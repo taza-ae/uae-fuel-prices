@@ -8,8 +8,9 @@
 
 Petrol and diesel prices in the United Arab Emirates for **every month since fuel prices were deregulated in August 2015**:
 Super 98, Special 95, E-Plus 91 and diesel, in dirhams per litre, as set by the UAE Fuel Price Committee. Every month
-carries a link to the announcement it was taken from, an archived copy of that page and a second source it was checked
-against. A GitHub Action adds the new month after each announcement.
+carries a link to the announcement or report it was taken from, and nearly every month an archived copy of that page and
+a second source it was checked against; the few exceptions are listed in [`SOURCES.md`](SOURCES.md). A GitHub Action adds
+the new month after each announcement.
 
 [Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=uae-fuel-prices&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
 about the city.
@@ -88,8 +89,9 @@ since 1 August 2015, following global prices. Its announcements are carried by W
 Distribution, ENOC, Emarat) and every UAE newspaper, but there is no official archive of past months.
 
 Every month was looked up by hand in official releases and in the UAE press (Khaleej Times, Gulf News, The National,
-Emirates 24|7 and others) and confirmed by **two different outlets**. Where sources disagreed, a third was found and the
-reasons are written in the `note` column and in [`SOURCES.md`](SOURCES.md). The usual causes are a story that gives
+Emirates 24|7 and others) and confirmed by **two different outlets**, except three months of 2017 and 2018 for which only
+one was found. Where sources disagreed, a third was found and the reasons are written in the `note` column and in
+[`SOURCES.md`](SOURCES.md). The usual causes are a story that gives
 last month's figure, a typo in the text that the article's own table contradicts, and later "price history" tables
 copied with a row out of place.
 

@@ -3,7 +3,7 @@
 #
 # Petrol and diesel prices in the United Arab Emirates for every month since deregulation in August 2015: Super 98,
 # Special 95, E-Plus 91 and diesel, AED per litre, as set by the UAE Fuel Price Committee. Every month has a source
-# link, an archived copy and a second source. Compiled by [Taza](https://taza.ae/).
+# link, and nearly every month an archived copy and a second source. Compiled by [Taza](https://taza.ae/).
 #
 # [Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 #
