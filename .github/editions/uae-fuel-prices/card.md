@@ -41,7 +41,7 @@ adds the new month after each announcement; the editions here follow the GitHub 
 | `vat_included` | `yes` from January 2018, when the UAE introduced 5% VAT; the announced pump prices include it from then on |
 | `source_name`, `source_url` | The announcement or news report the four prices were read from |
 | `archive_url` | A copy of that page in the Internet Archive's Wayback Machine, in case the link moves |
-| `check_name`, `check_url` | A second, independent outlet that gives the same four prices |
+| `check_name`, `check_url` | A second, independent outlet that gives the same prices; where it gives fewer than four grades, or none was found, the note says so |
 | `note` | Anything a reader should know about that month: a conflict between sources, a weaker check |
 
 ## Load it
