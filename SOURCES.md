@@ -42,8 +42,9 @@ for an article about January 2022.
 - **E-Plus 91 from a single outlet:** several months in 2018–2021 (named in each row's note). Many reports give only Super
   98, Special 95 and diesel.
 - **E-Plus 91 from a price-history site only:** 2018-10 (2.40) and 2021-03 (1.93).
-- **E-Plus 91 inferred:** 2020-01 (2.05; petrol prices unchanged from December 2019) and 2020-05, 2020-06, 2020-08
-  (1.72; prices held from April 2020 to January 2021, and 1.72 is printed for the months around them).
+- **E-Plus 91 inferred:** 2020-01 (2.05; petrol prices unchanged from December 2019) and 2020-04, 2020-05, 2020-06,
+  2020-08 (1.72; prices held from April 2020 to January 2021, and 1.72 is printed for July and for September to December
+  2020).
 - **Later articles only:** for 2015-10, 2017-08 and 2018-08 no announcement-day article was found; the prices come
   from the next month's reports.
 
