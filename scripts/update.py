@@ -11,6 +11,7 @@ The UAE Fuel Price Committee announces next month's prices in the last days of e
 The month is added when both pages give the same four prices. If by the 3rd only one page has them, the month is
 added from that page and the note asks for a check by hand. An archived copy of the source page is requested from the
 Wayback Machine. Standard library only. Usage: python3 scripts/update.py [--dry-run]
+       python3 scripts/update.py --late   exit 1 if it is the 3rd or later and this month is not in the table
 """
 import csv
 import html
@@ -112,6 +113,11 @@ def archive(url):
     return ""
 
 
+def is_late(last_month, today):
+    """True from the 3rd on when the table has no row for the current month."""
+    return today.day >= 3 and last_month < today.strftime("%Y-%m")
+
+
 def main():
     dry = "--dry-run" in sys.argv
     with open(CSV, newline="", encoding="utf-8") as f:
@@ -119,6 +125,10 @@ def main():
         header = list(rows[0].keys())
     target = next_month(rows[-1]["month"])
     today = datetime.now(timezone.utc)
+    if "--late" in sys.argv:
+        if is_late(rows[-1]["month"], today):
+            sys.exit(f"{today:%Y-%m} is not in the table: read the announcement and add the month by hand")
+        return
     log(f"last month in the table: {rows[-1]['month']}; looking for {target}")
 
     gn = ad = None

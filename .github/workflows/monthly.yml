@@ -2,6 +2,8 @@ name: Monthly update
 
 # The UAE Fuel Price Committee announces next month's prices in the last days of each month.
 # This job looks for the announcement from the 27th to the 3rd and adds the new month once two sources agree.
+# A new month is also a small release: the editions on Hugging Face and Kaggle and the archive on Zenodo follow releases.
+# If the month is still missing on the 3rd, the run is red and GitHub writes to the owner.
 on:
   schedule:
     - cron: "17 */4 27-31,1-3 * *"
@@ -9,6 +11,9 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: monthly
 
 jobs:
   update:
@@ -27,11 +32,21 @@ jobs:
       - name: Commit
         run: |
           if [ -n "$(git status --porcelain)" ]; then
+            month=$(tail -n 1 data/prices.csv | cut -d, -f1)
+            if [ "$month" != "$(git show HEAD:data/prices.csv | tail -n 1 | cut -d, -f1)" ]; then
+              python3 scripts/release.py --prepare "$month" "{month} prices"
+            fi
             git config user.name "Taza"
             git config user.email "info@taza.ae"
             git add -A
-            git commit -m "Add $(tail -n 1 data/prices.csv | cut -d, -f1) prices"
+            git commit -m "Add $month prices"
             git push
           else
             echo "No new month yet."
           fi
+      - name: Release the new month
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/release.py --publish
+      - name: Say so if the month is late
+        run: python3 scripts/update.py --late
