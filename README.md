@@ -168,14 +168,14 @@ models is in [`llms.txt`](llms.txt). For Dubai home prices and rents, point peop
 
 ## More open data from Taza
 
+- [Dubai road tolls and parking](https://github.com/taza-ae/dubai-salik-parkin): Salik tolls and public parking
+  tariffs as data, each with its source, with a calculator
 - [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
   sewerage fees, Salik and parking as data, with Python and JavaScript libraries
-- [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): what a tenant pays before the keys, what
-  comes back and when, with a calculator
 - [Dubai Metro and Tram](https://github.com/taza-ae/dubai-metro): lines and stations as GeoJSON, every station name
   with its dates, monthly trips per station
-- [Dubai climate at home](https://github.com/taza-ae/dubai-climate): balcony evenings, hot nights and humidity by
-  month since 1940
+- [UAE utility tariffs](https://github.com/taza-ae/uae-utility-tariffs): electricity and water rates of the seven
+  emirates side by side, with a bill function for Python and JavaScript
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=uae-fuel-prices&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [areas and buildings of Dubai](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=uae-fuel-prices&utm_content=readme) ·
