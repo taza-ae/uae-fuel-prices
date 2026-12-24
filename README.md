@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=uae-fuel-prices&utm_content=readme-cover"><img src="img/cover.png" alt="UAE fuel prices: petrol and diesel at the pump, every month since deregulation. Super 98, Special 95, E-Plus 91 and diesel, with a source link and an archived copy for every month. An open dataset by Taza." width="100%"></a>
+  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=uae-fuel-prices&utm_content=readme-cover"><img src="img/cover.png" alt="UAE fuel prices: petrol and diesel at the pump, every month since deregulation. Super 98, Special 95, E-Plus 91 and diesel, with a source link for every month. An open dataset by Taza." width="100%"></a>
 </p>
 
 # UAE fuel prices
