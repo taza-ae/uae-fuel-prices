@@ -19,7 +19,7 @@ import pandas as pd
 pd.set_option("display.width", 160)
 pd.set_option("display.max_colwidth", 80)
 
-RELEASE = "v1.0.0"  # the GitHub release this edition was built from
+RELEASE = "v1.0.2"  # the GitHub release this edition was built from
 GRADES = {"super98": "Super 98", "special95": "Special 95", "eplus91": "E-Plus 91", "diesel": "Diesel"}
 COLOURS = {"super98": "#0f3b5f", "special95": "#2f7fb8", "eplus91": "#7cc4c0", "diesel": "#c9772b"}
 CREDIT = "Source: Taza (https://taza.ae), uae-fuel-prices, CC BY 4.0"

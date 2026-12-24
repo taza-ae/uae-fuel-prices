@@ -1,6 +1,19 @@
 # Changelog
 
-New months are added by the monthly workflow and are not listed here. This file records changes to past months and to the format.
+The monthly workflow adds each new month and makes a release of it; the entry says which month. The other entries record changes to
+past months and to the format.
+
+## 1.0.2 (2026-12-24)
+
+No price changed.
+
+- A new month is now a release of its own, made by the monthly job right after it adds the prices, so the tables on
+  Hugging Face and Kaggle and the archive on Zenodo get it within a day. If the month is still missing on the 3rd, the job
+  fails and a person adds it.
+- The texts say which months have no archived copy (March 2018) or no second outlet; the cover no longer promises an
+  archived copy for every month.
+- The starter notebook reads the tables of the release it came with.
+- Checks of the links and of the release number on every push.
 
 ## 1.0.1 (2026-12-17)
 
