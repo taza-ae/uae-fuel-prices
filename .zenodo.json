@@ -1,7 +1,7 @@
 {
   "title": "UAE fuel prices: monthly petrol and diesel prices since August 2015",
   "upload_type": "dataset",
-  "description": "<p>Retail prices of Super 98, Special 95 and E-Plus 91 petrol and of diesel in the United Arab Emirates for every month since fuel prices were deregulated in August 2015, as set by the UAE Fuel Price Committee. Each month carries the link to the announcement or report it was taken from, and nearly every month an archived copy and a second source it was checked against.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "description": "<p>Retail prices of Super 98, Special 95 and E-Plus 91 petrol and of diesel in the United Arab Emirates for every month since fuel prices were deregulated in August 2015, as set by the UAE Fuel Price Committee. Each month carries the link to the announcement or report it was taken from, and nearly every month an archived copy and a second source it was checked against.</p><p><a href=\"https://taza.ae/\">Taza</a>: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.</p>",
   "creators": [
     {
       "name": "Taza"
