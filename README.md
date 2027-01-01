@@ -21,16 +21,16 @@ the new month after each announcement.
 ## This month
 
 <!-- AUTO:latest -->
-**December 2026**, AED per litre, the same in every emirate:
+**January 2027**, AED per litre, the same in every emirate:
 
 | Grade | Price | Change on the month before |
 |---|---|---|
-| Super 98 | **3.28** | −0.88 |
-| Special 95 | **3.16** | −0.88 |
-| E-Plus 91 | **3.09** | −0.88 |
-| Diesel | **4.24** | −0.51 |
+| Super 98 | **3.07** | −0.21 |
+| Special 95 | **2.95** | −0.21 |
+| E-Plus 91 | **2.88** | −0.21 |
+| Diesel | **3.54** | −0.70 |
 
-Announced by the UAE Fuel Price Committee; source: [The National](https://www.thenationalnews.com/business/energy/2026/11/30/uae-slashes-petrol-prices-by-more-than-20-for-december/).
+Announced by the UAE Fuel Price Committee; source: [Gulf News, historical fuel rates](https://gulfnews.com/gold-forex/historical-fuel-rates).
 <!-- /AUTO:latest -->
 
 <p align="center"><img src="img/super98.svg" alt="Step chart of the UAE Super 98 petrol price per litre for every month since August 2015, with the July 2022 peak marked. The same figures are in data/prices.csv." width="100%"></p>
@@ -54,6 +54,7 @@ Average of the monthly prices, AED per litre.
 | 2024 | 12 | 2.94 | 2.83 | 2.76 | 2.90 | 2.61 – 3.34 |
 | 2025 | 12 | 2.67 | 2.55 | 2.48 | 2.68 | 2.57 – 2.77 |
 | 2026 | 12 | 3.43 | 3.32 | 3.24 | 3.92 | 2.45 – 4.40 |
+| 2027 | 1 | 3.07 | 2.95 | 2.88 | 3.54 | 3.07 – 3.07 |
 <!-- /AUTO:years -->
 
 ## What is in the table

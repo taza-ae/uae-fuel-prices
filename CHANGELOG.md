@@ -3,6 +3,10 @@
 The monthly workflow adds each new month and makes a release of it; the entry says which month. The other entries record changes to
 past months and to the format.
 
+## 1.0.3 (2027-01-01)
+
+- New month: January 2027 prices.
+
 ## 1.0.2 (2026-12-24)
 
 No price changed.

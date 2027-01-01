@@ -1916,5 +1916,19 @@
   "check_name": "Gulf News",
   "check_url": "https://gulfnews.com/business/energy/uae-petrol-diesel-prices-for-december-2026-announced-1.500765579",
   "note": "Largest monthly fall in petrol prices since deregulation (−0.88)."
+ },
+ {
+  "month": "2027-01",
+  "super98": 3.07,
+  "special95": 2.95,
+  "eplus91": 2.88,
+  "diesel": 3.54,
+  "vat_included": "yes",
+  "source_name": "Gulf News, historical fuel rates",
+  "source_url": "https://gulfnews.com/gold-forex/historical-fuel-rates",
+  "archive_url": "https://web.archive.org/web/20270101125313/https://gulfnews.com/gold-forex/historical-fuel-rates",
+  "check_name": "ADNOC Distribution, fuel prices",
+  "check_url": "https://www.adnocdistribution.ae/en/consumer-fuel",
+  "note": "Added automatically; both pages agree."
  }
 ]
